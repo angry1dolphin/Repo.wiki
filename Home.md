@@ -21,8 +21,12 @@ I want obstacles in the game
 So there is some level of difficulty.
 
 As high school student
-I want a good looking webpage
+I want a good looking web page
 So that it is more enjoyable to visit.
+
+As a 14 year old girl,
+I want borders
+So that my character cannot leave the game scene.
 
 **Game Plan:**
 
@@ -34,6 +38,7 @@ All of the following elements in the website are taken directly from the user st
 
 1. Create obstacles
 2. Character Creation
-3. High Scores (and current score)
-4. Good looking webpage
+3. Border Creation
+4. High Scores (and current score)
+5. Good looking webpage
 
