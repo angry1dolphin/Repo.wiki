@@ -4,7 +4,7 @@ Welcome to the Repo wiki!
 
 ![](https://postimg.org/image/z0pucwl0v/)
 
-**DAY 1:**
+**DAY 1: SPRINT PLANNING**
 
 **User Stories (Sprint backlog):**
 
