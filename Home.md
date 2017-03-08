@@ -4,7 +4,7 @@ Welcome to the Repo wiki!
 
 ![](https://postimg.org/image/z0pucwl0v/)
 
-**User Stories (day 1, scrum meeting):**
+**User Stories (day 1, scrum meeting, sprint backlog):**
 
 As an 11 year old boy,
 I want to get high scores
