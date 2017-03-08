@@ -1,6 +1,11 @@
 Welcome to the Repo wiki!
 
+**Here is the team!**
+
+![](https://postimg.org/image/z0pucwl0v/)
+
 **User Stories (day 1, scrum meeting):**
+
 As an 11 year old boy,
 I want to get high scores
 So I can beat my friends.
