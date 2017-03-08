@@ -4,7 +4,9 @@ Welcome to the Repo wiki!
 
 ![](https://postimg.org/image/z0pucwl0v/)
 
-**User Stories (day 1, scrum meeting, sprint backlog):**
+**DAY 1:**
+
+**User Stories (Sprint backlog):**
 
 As an 11 year old boy,
 I want to get high scores
@@ -22,5 +24,16 @@ As high school student
 I want a good looking webpage
 So that it is more enjoyable to visit.
 
+**Game Plan:**
 
+One of our ideas today (learning from the sprint backlog/user stories) was to make a game where the player controlled a character that had to avoid certain blocks/obstacles, and had to go get coins. The coins could add to the total score, and if high enough would be the highscore.
+
+**Sprint Backlog Priority Chart:**
+
+All of the following elements in the website are taken directly from the user stories.
+
+1. Create obstacles
+2. Character Creation
+3. High Scores (and current score)
+4. Good looking webpage
 
